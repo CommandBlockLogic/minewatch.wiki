@@ -6,7 +6,7 @@ MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: J
 
 # 致谢名单（字母序）
 - 服务器：空白  
-- 地  图：铃子 SPGoding  
+- 地  图：HerobrineXia 铃子 Mars_Cloud SPGoding  
 - 数据包：SPGoding  
 - 资源包：  
     - 贴图：Mars_Cloud 折君  
