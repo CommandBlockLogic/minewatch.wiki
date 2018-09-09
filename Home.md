@@ -38,4 +38,4 @@ MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: J
 ![元素使：pca 技能打断表](https://i.loli.net/2018/09/09/5b94ad73b6f90.png)
 
 ## 末影人
-![末影人 技能打断表](https://i.loli.net/2018/09/09/5b94ad739b1bf.png)
+![末影人 技能打断表](https://i.loli.net/2018/09/09/5b94ae27a20f4.png)
