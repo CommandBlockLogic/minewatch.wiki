@@ -26,7 +26,7 @@ MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: J
 | - | - |
 | 1 | 10 |
 | 2 | 8 |
-| 3.. | 6 |
+| 3及以上 | 6 |
 
 # 角色
 在游戏进行过程中，玩家可以在任意时间在重生点更换自己使用的角色。下面将详细介绍每一个角色。
@@ -38,3 +38,5 @@ MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: J
 
 ## 末影人
 ![末影人 技能打断表](https://i.loli.net/2018/09/09/5b94ae27a20f4.png)
+
+# 排位机制
