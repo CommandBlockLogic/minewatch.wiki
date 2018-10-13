@@ -24,5 +24,3 @@ MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: J
 | 1 | 10 |
 | 2 | 8 |
 | 3及以上 | 6 |
-
-# 竞技分数
