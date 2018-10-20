@@ -12,8 +12,8 @@ MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: J
     - 贴图：Mars_Cloud _Minecraft_ 折君  
     - 模型：SPGoding 折君  
     - 音效：_Minecraft Overwatch_  
-- 发  电：[赞助者名单](http://spgoding.com/lovers/)  
-- 平  台：[MCBBS](http://www.mcbbs.net) [爱发电](https://afdian.com) [GitHub](https://github.com)
+- 发  电：[发电名单](https://afdian.net/@SPGoding/thank)  
+- 平  台：[MCBBS](http://www.mcbbs.net) [爱发电](https://afdian.net) [GitHub](https://github.com)
 
 # 游戏机制
 
