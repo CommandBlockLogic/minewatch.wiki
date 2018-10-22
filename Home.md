@@ -4,7 +4,7 @@
 # MineWatch 简介
 MineWatch 是由 Command Block Logic 小组制作的一个适用于 Minecraft: Java 版 的多人游戏地图。该地图为使用一个过气游戏（Minecraft）向另一个过气游戏（Overwatch）的致敬之作。
 
-# 致谢名单（字母序）
+# 致谢名单（字典序）
 - 服务器：空白  
 - 地  图：HerobrineXia 铃子 Mars_Cloud SPGoding  
 - 数据包：SPGoding  
